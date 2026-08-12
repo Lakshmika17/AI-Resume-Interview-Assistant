@@ -1,0 +1,109 @@
+/* ===========================================================
+   AI Resume & Interview Assistant — Global Stylesheet
+   =========================================================== */
+
+/* ---- Base tweaks ---- */
+.main .block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1100px;
+}
+
+/* ---- Header ---- */
+.app-header {
+    padding: 1.6rem 1.8rem;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #a855f7 100%);
+    margin-bottom: 1.6rem;
+    box-shadow: 0 8px 24px rgba(99, 102, 241, 0.25);
+}
+.app-header h1 {
+    color: #ffffff !important;
+    margin: 0;
+    font-weight: 800;
+    font-size: 1.9rem;
+}
+.app-header .app-subtitle {
+    color: #ede9fe;
+    margin-top: 0.4rem;
+    margin-bottom: 0;
+    font-size: 1rem;
+}
+
+/* ---- Sidebar branding ---- */
+.sidebar-brand h2 {
+    font-size: 1.15rem;
+    font-weight: 800;
+    margin-bottom: 0.2rem;
+}
+
+/* ---- Feature cards on home page ---- */
+.feature-card {
+    background: var(--background-color, #ffffff);
+    border: 1px solid rgba(120, 120, 160, 0.18);
+    border-radius: 14px;
+    padding: 1.2rem 1.3rem;
+    height: 100%;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.feature-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(99, 102, 241, 0.15);
+}
+.feature-card h3 {
+    margin-top: 0;
+    font-size: 1.05rem;
+}
+.feature-card p {
+    font-size: 0.9rem;
+    opacity: 0.85;
+    margin-bottom: 0;
+}
+
+/* ---- Score / metric badges ---- */
+.score-badge {
+    display: inline-block;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+    font-size: 0.9rem;
+}
+
+/* ---- Buttons ---- */
+.stButton > button {
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 0.5rem 1.1rem;
+    transition: all 0.15s ease;
+}
+.stButton > button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(99, 102, 241, 0.25);
+}
+
+/* ---- Chat bubbles spacing ---- */
+[data-testid="stChatMessage"] {
+    border-radius: 14px;
+    padding: 0.3rem 0.2rem;
+}
+
+/* ---- Divider spacing ---- */
+hr {
+    margin: 1.2rem 0;
+}
+
+/* ---- Mobile responsiveness ---- */
+@media (max-width: 640px) {
+    .app-header {
+        padding: 1.1rem 1.2rem;
+    }
+    .app-header h1 {
+        font-size: 1.4rem;
+    }
+    .main .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
